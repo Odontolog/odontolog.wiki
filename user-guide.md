@@ -1,6 +1,6 @@
 ## Guia do Usuário — Odontolog
 
-Bem-vindo ao Odontologo sistema de gestão de prontuários da clínicas-escola da Faculdade de Odontologia da UFAL (FOUFAL). Este guia rápido explica, como acessar e usar as funções principais do sistema. Destina-se a alunos e supervisores.
+Bem-vindo ao Odontolog, sistema de gestão de prontuários da clínicas-escola da Faculdade de Odontologia da UFAL (FOUFAL). Este guia rápido explica, como acessar e usar as funções principais do sistema. Destina-se a alunos e supervisores.
 
 ## Principais funcionalidades do sistema
 
@@ -12,15 +12,27 @@ Bem-vindo ao Odontologo sistema de gestão de prontuários da clínicas-escola d
 
 ## Primeiro acesso
 
-> Foto login + foto alterar senha"
-
 1. Abra o navegador e acesse https://odontolog.tech.
-2. Insira seu e-mail institucional e senha. As senhas padrão são o código de matrícula e o SIAPE para alunos e supervisores, respectivamente.
+2. Insira seu e-mail institucional e senha. As senhas padrão são o código de matrícula e o siape para alunos e supervisores, respectivamente.
 3. Clique em "Entrar".
 4. Insira uma nova senha.
 5. Confirme sua nova senha.
-6. Clique em "Confirmar e Continuar".
+6. Clique em "Confirmar e continuar".
 7. Insira suas novas credenciais para acessar o sistema.
+
+## [Supervisor] Cadastrar outro supervisor
+
+1. Clique no ícone de "mais" (+) na barra superior e selecione "Novo supervisor".
+2. No modal aberto, preencha os campos obrigatórios (ex.: nome, email, siape, etc).
+3. Revise as informações.
+4. Clique em "Adicionar" para finalizar o cadastro do supervisor.
+
+## [Supervisor] Cadastrar um aluno
+
+1. Clique no ícone de "mais" (+) na barra superior e selecione "Novo aluno", ou no botão de mesmo nome no cabeçalho da página de [Alunos](https://odontolog.tech/students).
+2. No modal aberto, preencha os campos obrigatórios (ex.: nome, email, matrícula, etc).
+3. Revise as informações.
+4. Clique em "Adicionar" para finalizar o cadastro do aluno.
 
 ## [Supervisor] Cadastrar um paciente
 
@@ -34,20 +46,6 @@ Bem-vindo ao Odontologo sistema de gestão de prontuários da clínicas-escola d
 >
 > - Preencha os campos obrigatórios com cuidado. Dados básicos ajudam na triagem e no histórico.
 > - Evite duplicar pacientes. Verifique se o paciente já existe antes de criar.
-
-## [Supervisor] Cadastrar outro supervisor
-
-1. Clique no ícone de "mais" (+) na barra superior e selecione "Novo supervisor".
-2. No modal aberto, preencha os campos obrigatórios (ex.: nome, email, siape, etc).
-3. Revise as informações.
-4. Clique em "Adicionar" para salvar o supervisor.
-
-## [Supervisor] Cadastrar um aluno
-
-1. Clique no ícone de "mais" (+) na barra superior e selecione "Novo aluno", ou no botão de mesmo nome no cabeçalho da página de [Alunos](https://odontolog.tech/students).
-2. No modal aberto, preencha os campos obrigatórios (ex.: nome, email, matricula, etc).
-3. Revise as informações.
-4. Clique em "Adicionar" para salvar o aluno.
 
 ## Visualizar listagem de pacientes
 
@@ -66,33 +64,110 @@ Para ver todos os pacientes cadastrados, acesse a página de [Pacientes](https:/
 ## Editar dados básicos de um paciente
 
 1. Acesse o prontuário do paciente.
-2. Clique no no ícone de "editar" localizado no cabeçalho do prontuário.
+2. Clique no ícone de "editar" localizado no cabeçalho do prontuário.
 3. No modal aberto, atualize as informações desejadas.
 4. Clique em "Adicionar" para alterar as informações inseridas.
 
 ## Visualizar procedimentos finalizados de um paciente
 
-- Um subtópico => Visualizar resumo de Procedimento realizado
+1. Acesse o prontuário do paciente.
+2. A página do histórico de procedimentos deve ser a primeira aberta. Caso contrário, clique na aba "Histórico Geral"
+3. Clique em um dos procedimentos para ver um resumo na seção lateral.
+
+> [!IMPORTANT]
+> Na seção "Histórico de procedimentos", são apresentados em ordem cronológica apenas os procedimentos realizados e validados por supervisores.
+
+> [!NOTE]
+> Na versão mobile, ao clicar no card de um procedimento o usuário é levado diretamente para a página principal do procedimento.
 
 ## Especificar data da próxima consulta do paciente
 
-1. Acesse a aba de Histórico Geral dentro do prontuário do paciente.
-2. Localize o a seção de "Próxima consulta".
-3. Clique no icone de "editar".
-4. Selecione a data da próxima consulta.
-5. Clique em "Salvar" para registrar a nova data.
+1. Acesse o prontuário do paciente.
+2. Clique na aba "Histórico Geral".
+3. Localize a seção de "Próxima consulta".
+4. Clique no ícone de "editar".
+5. Selecione a data da próxima consulta.
+6. Clique em "Salvar" para registrar a nova data.
+
+> [!NOTE]
+> A seção de próxima consulta serve para indicar ao usuário a data combinada entre aluno e paciente para seu retorno à clínica.
 
 ## Realizar anamnese de um paciente
 
+1. Acesse o prontuário do paciente.
+2. Clique na aba "Anamnese".
+3. Na seção "Queixa Principal", clique no botão de editar (canto superior esquerdo).
+
+![alt text](assets/anamnese_01.png)
+
+4. Preencha informações no campo de texto.
+5. Clique em "Salvar".
+
+![alt text](assets/anamnese_02.png)
+
+6. Faça o mesmo para as demais seções
+
+> [!NOTE]
+> As alterações feitas no formulário da anamnese do paciente são registrada na seção "Histórico de modificações".
+
 ## Visualizar histórico de exames físicos de um paciente
 
-- Um subtópico => Visualizar resumo do exame físico
+1. Acesso o prontuário do paciente.
+2. Clique na aba "Exames Físicos".
+
+![alt text](assets/fisicos_01.png)
+
+3. Clique em um dos exames para ver um resumo das informações na seção lateral.
+
+![alt text](assets/fisicos_02.png)
 
 ## Criar novo exame físico para um paciente
 
-informações sobre o exame físico
+1. Na aba "Exames Físicos", localize a seção "Histórico de Exames Físicos".
+2. Clique no ícone de "mais" (+).
+3. No modal aberto, selecione o tipo de exame a ser registrado.
 
-- Explicar como preencher cada campo e o que eles são
+![alt text](assets/fisicos_03.png)
+
+4. Clique em "Confirmar".
+5. Você será redirecionado para a página de registro do exame físico.
+
+## Registrar informações de um exame físico
+
+Na página de registro de um exame físico, temos várias seções importantes. São elas:
+
+1. Diagnóstico: Registrar a conclusão obtida a partir da realização do exame.
+2. Observações: Registrar observações adicionais.
+3. Documentos e arquivos: Anexar fichas preenchidas, exames de imagem e outros documentos digitais.
+4. Supervisores: Selecionar supervisores para revisar a atividade
+5. Encarregado: Selecionar o aluno responsável pela atividade
+6. Dentes/Regiões: Selecionar o dente ou região da boca que sofreu intervenção na presente atividade
+7. Seção de estudos: Selecionar qual especialidade é responsável pela atividade.
+8. Histórico de atividades: Registrar todas as alterações feitas nas outras seções.
+
+![alt text](assets/fisicos_04.png)
+
+Para alterar os campos de texto "Diagnóstico" e "Observações", siga os passos abaixo.
+
+1. Clique no botão de editar no canto superior direito da seção.
+2. Edite o texto da caixa de texto.
+3. Clique em "Salvar".
+
+Para editar os campos de seleção "Supervisores", "Encarregado", "Dentes/Regiões" e "Seção de estudo", siga os passos abaixo.
+
+1. Clique no botão de editar no canto superior direito da seção.
+2. No menu de contexto aberto, selecione o valor desejado.
+3. Clique em "Salvar"
+
+![alt text](assets/fisicos_05.png)
+
+Para o campo de upload de documentos e arquivos, siga os passos abaixo.
+
+1. Clique no botão de upload no canto superior direito da seção.
+2. No modal aberto, arraste e solte um arquivo na região pontilhada ou clique para selecionar um arquivo.
+3. Clique em "Salvar".
+
+![alt text](assets/fisicos_06.png)
 
 ## Visualizar histórico de planos de tratamento de um paciente
 
@@ -110,7 +185,7 @@ informações sobre o exame físico
 
 ## Visualizar documentos e exames de um paciente
 
-1. Acesso o prontuário de um paciente.
+1. Acesso o prontuário do paciente.
 2. Clique na aba "Documentos".
 3. Clique em uma das cards de documento para visualizar em mais detalhes.
 
@@ -123,11 +198,11 @@ Na aba "Documentos", além de visualizar todos os documentos anexados a exames f
 
 1. Clique no ícone de upload no canto superior direito da seção "Documentos e exames".
 2. No modal aberto, arraste e solte um arquivo na região pontilhada ou clique para selecionar um arquivo.
-
+3. Clicar em "Salvar".
 
 ## [Supervisor] Conceder permissão de acesso a um aluno
 
-1. Acesso o prontuário de um paciente.
+1. Acesso o prontuário do paciente.
 2. Clique na aba "Configurações".
 3. Clique no ícone de "mais" (+) da seção "Permissões".
 4. Clique no seletor e selecione o aluno que deve receber permissão.
