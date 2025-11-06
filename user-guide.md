@@ -30,7 +30,7 @@ Bem-vindo ao Odontologo sistema de gestão de prontuários da clínicas-escola d
 4. Clique em "Adicionar" para salvar o paciente.
 5. Após o salvamento, você será redirecionado automaticamente ao prontuário do paciente.
 
-> [!TIP]:
+> [!TIP]
 >
 > - Preencha os campos obrigatórios com cuidado. Dados básicos ajudam na triagem e no histórico.
 > - Evite duplicar pacientes. Verifique se o paciente já existe antes de criar.
@@ -119,7 +119,7 @@ informações sobre o exame físico
 
 ## Anexar documento ou exames a um paciente
 
-Na aba "Documentos", além de visualizar todos os documentos anexados a exames físicos e procedimentos de um paciente, também é possível anexar documentos avulços. Para isso:
+Na aba "Documentos", além de visualizar todos os documentos anexados a exames físicos e procedimentos de um paciente, também é possível anexar documentos avulsos. Para isso siga os passos abaixo.
 
 1. Clique no ícone de upload no canto superior direito da seção "Documentos e exames".
 2. No modal aberto, arraste e solte um arquivo na região pontilhada ou clique para selecionar um arquivo.
