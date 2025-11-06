@@ -13,8 +13,14 @@ Bem-vindo ao Odontolog, sistema de gestão de prontuários da clínicas-escola d
 ## Primeiro acesso
 
 1. Abra o navegador e acesse https://odontolog.tech.
+
+![alt text](assets/user_03.png)
+
 2. Insira seu e-mail institucional e senha. As senhas padrão são o código de matrícula e o siape para alunos e supervisores, respectivamente.
-3. Clique em "Entrar".
+3. Clique em "Entrar". A página de troca de senha deve aparecer.
+
+![alt text](assets/user_04.png)
+
 4. Insira uma nova senha.
 5. Confirme sua nova senha.
 6. Clique em "Confirmar e continuar".
@@ -24,20 +30,29 @@ Bem-vindo ao Odontolog, sistema de gestão de prontuários da clínicas-escola d
 
 1. Clique no ícone de "mais" (+) na barra superior e selecione "Novo supervisor".
 2. No modal aberto, preencha os campos obrigatórios (ex.: nome, email, siape, etc).
+
+![alt text](assets/user_01.png)
+
 3. Revise as informações.
-4. Clique em "Adicionar" para finalizar o cadastro do supervisor.
+4. Clique em "Criar Supervisor" para finalizar o cadastro do supervisor.
 
 ## [Supervisor] Cadastrar um aluno
 
 1. Clique no ícone de "mais" (+) na barra superior e selecione "Novo aluno", ou no botão de mesmo nome no cabeçalho da página de [Alunos](https://odontolog.tech/students).
 2. No modal aberto, preencha os campos obrigatórios (ex.: nome, email, matrícula, etc).
+
+![alt text](assets/user_02.png)
+
 3. Revise as informações.
-4. Clique em "Adicionar" para finalizar o cadastro do aluno.
+4. Clique em "Criar Aluno" para finalizar o cadastro do aluno.
 
 ## [Supervisor] Cadastrar um paciente
 
 1. Clique no ícone de "mais" (+) na barra superior e selecione "Novo paciente", ou no botão de mesmo nome no cabeçalho da página de [Pacientes](https://odontolog.tech/patients).
 2. No modal aberto, preencha os campos obrigatórios (ex.: nome, data de nascimento, telefone, etc).
+
+![alt text](assets/patient_01.png)
+
 3. Revise as informações.
 4. Clique em "Adicionar" para salvar o paciente.
 5. Após o salvamento, você será redirecionado automaticamente ao prontuário do paciente.
@@ -45,11 +60,13 @@ Bem-vindo ao Odontolog, sistema de gestão de prontuários da clínicas-escola d
 > [!TIP]
 >
 > - Preencha os campos obrigatórios com cuidado. Dados básicos ajudam na triagem e no histórico.
-> - Evite duplicar pacientes. Verifique se o paciente já existe antes de criar.
+> - Verifique se o paciente já existe antes de criar.
 
 ## Visualizar listagem de pacientes
 
-Para ver todos os pacientes cadastrados, acesse a página de [Pacientes](https://odontolog.tech/patients). A lista mostra informações básicas (nome, última modificação e status do plano de tratamento); clique em um paciente para abrir o prontuário detalhado.
+Para ver todos os pacientes cadastrados, acesse a página de [Pacientes](https://odontolog.tech/patients). A lista mostra informações básicas (nome, última modificação e status do plano de tratamento). Clique em um paciente para abrir o prontuário detalhado.
+
+![alt text](assets/patient_02.png)
 
 > [!NOTE]
 > Alunos só conseguem visualizar prontuários para os quais tenham permissão. Sem acesso concedido, o prontuário permanecerá inacessível.
@@ -57,6 +74,9 @@ Para ver todos os pacientes cadastrados, acesse a página de [Pacientes](https:/
 ## Buscar por um paciente
 
 1. Clique no campo de busca na barra superior, ou utilize os atalhos `Ctrl/Cmd + K`, `Ctrl/Cmd + P` ou `/`.
+
+![alt text](assets/patient_03.png)
+
 2. Digite o nome (ou parte do nome) do paciente.
 3. Selecione o paciente nos resultados ou pressione Enter para abrir o prontuário.
 4. Se o paciente não aparecer, solicite que um supervisor o cadastre.
@@ -71,8 +91,10 @@ Para ver todos os pacientes cadastrados, acesse a página de [Pacientes](https:/
 ## Visualizar procedimentos finalizados de um paciente
 
 1. Acesse o prontuário do paciente.
-2. A página do histórico de procedimentos deve ser a primeira aberta. Caso contrário, clique na aba "Histórico Geral"
+2. A página do histórico de procedimentos deve ser a primeira aberta. Caso contrário, clique na aba "Histórico Geral".
 3. Clique em um dos procedimentos para ver um resumo na seção lateral.
+
+![alt text](assets/procedure_01.png)
 
 > [!IMPORTANT]
 > Na seção "Histórico de procedimentos", são apresentados em ordem cronológica apenas os procedimentos realizados e validados por supervisores.
@@ -88,6 +110,8 @@ Para ver todos os pacientes cadastrados, acesse a página de [Pacientes](https:/
 4. Clique no ícone de "editar".
 5. Selecione a data da próxima consulta.
 6. Clique em "Salvar" para registrar a nova data.
+
+![alt text](assets/procedure_02.png)
 
 > [!NOTE]
 > A seção de próxima consulta serve para indicar ao usuário a data combinada entre aluno e paciente para seu retorno à clínica.
@@ -112,7 +136,7 @@ Para ver todos os pacientes cadastrados, acesse a página de [Pacientes](https:/
 
 ## Visualizar histórico de exames físicos de um paciente
 
-1. Acesso o prontuário do paciente.
+1. Acesse o prontuário do paciente.
 2. Clique na aba "Exames Físicos".
 
 ![alt text](assets/fisicos_01.png)
@@ -171,23 +195,86 @@ Para o campo de upload de documentos e arquivos, siga os passos abaixo.
 
 ## Visualizar histórico de planos de tratamento de um paciente
 
-- Um subtópico => Visualizar resumo do plano de tratamento
+1. Acesse o prontuário do paciente.
+2. Clique na aba "Tratamentos".
+
+![alt text](assets/treatments_01.png)
+
+3. Clique em um dos planos de tratamento para ver um resumo das informações na seção lateral.
+
+![alt text](assets/treatments_02.png)
 
 ## Criar novo plano de tratamento para um paciente
 
+1. Na aba "Tratamentos", localize a seção "Planos de tratamento".
+2. Clique no ícone de "mais" (+).
+3. No modal aberto, clique em "Confirmar".
+
+![alt text](assets/treatments_03.png)
+
+4. Você será redirecionado para a página do plano de tratamento.
+
 ## Elaboração do plano de tratamento
 
-## Visualizar procedimentos de um plano de tratamento
+A página do plano de tratamento é similar à página do exame físico, exceto pela seção "Procedimentos do plano". Para adicionar um novo plano siga os passos abaixo.
 
-- Mostrar tanto a opção pelo resumo, quanto a opção pela página em si
+![alt text](assets/treatments_04.png)
+
+1. Localize a seção "Planos de tratamento".
+2. Clique no ícone de "mais" (+) no canto superior direito.
+3. No modal aberto, selecione o procedimento desejado, os dentes relacionados, a sessão planejada e área de estudo.
+
+![alt text](assets/treatments_05.png)
+
+4. Clique em "Adicionar".
+5. O procedimento deve aparecer na listagem.
+
+> [!NOTE]
+> A sessão planejada é um número inteiro.
+
+Para editar um procedimento, siga os passos abaixo.
+
+1. Clique no ícone "opções" (...) do procedimento desejado e selecione a opção "Editar".
+2. No modal aberto, altere as informações desejadas.
+3. Clique em "Adicionar".
+
+Para deletar um procedimento, siga os passos abaixo.
+
+1. Clique no ícone "opções" (...) do procedimento desejado e selecione a opção "Excluir".
+2. No modal aberto, clique em "Confirmar".
+
+![alt text](assets/treatments_06.png)
+
+## Acessar um procedimento de um plano
+
+1. Acesse o prontuário do paciente.
+2. Clique na aba "Tratamentos".
+3. Clique no planos de tratamento desejado.
+4. Na seção de resumo lateral, clique no nome do procedimento desejado.
+
+![alt text](assets/treatments_07.png)
+
+Ou
+
+1. Acesse a página do plano de tratamento.
+2. Na seção "Procedimentos do plano", clique no nome do procedimento desejado.
+
+![alt text](assets/treatments_08.png)
 
 ## Registrar informações sobre o procedimento
 
+A página do procedimento é exatamente igual à página do exame físico. Ver tópico [Registrar informações de um exame físico](https://github.com/Odontolog/odontolog/wiki/user-guide#registrar-informa%C3%A7%C3%B5es-de-um-exame-f%C3%ADsico).
+
 ## Visualizar documentos e exames de um paciente
 
-1. Acesso o prontuário do paciente.
+1. Acesse o prontuário do paciente.
 2. Clique na aba "Documentos".
+
+![alt text](assets/documentos_01.png)
+
 3. Clique em uma das cards de documento para visualizar em mais detalhes.
+
+![alt text](assets/documentos_02.png)
 
 > [!NOTE]
 > Todos os documentos anexados a exames físicos ou procedimentos são listados nessa página.
@@ -200,15 +287,25 @@ Na aba "Documentos", além de visualizar todos os documentos anexados a exames f
 2. No modal aberto, arraste e solte um arquivo na região pontilhada ou clique para selecionar um arquivo.
 3. Clicar em "Salvar".
 
+![alt text](assets/documentos_03.png)
+
 ## [Supervisor] Conceder permissão de acesso a um aluno
 
-1. Acesso o prontuário do paciente.
+1. Acesse o prontuário do paciente.
 2. Clique na aba "Configurações".
+
+![alt text](assets/permission_01.png)
+
 3. Clique no ícone de "mais" (+) da seção "Permissões".
+
+![alt text](assets/permission_02.png)
+
 4. Clique no seletor e selecione o aluno que deve receber permissão.
 5. Clique em "Salvar".
 
 Se o processo for bem sucedido, o aluno selecionado deve aparecer na listagem da seção de "Permissões".
+
+![alt text](assets/permission_03.png)
 
 > [!NOTE]
 > Para revogar o acesso de um aluno, basta clicar no ícone de lixeira.
@@ -217,10 +314,14 @@ Se o processo for bem sucedido, o aluno selecionado deve aparecer na listagem da
 
 Depois de preencher os dados de um exame físico, plano de tratamento ou procedimento (artefatos), o aluno deve requisitar a validação de um ou mais supervisores. Para isso, siga os passos abaixo.
 
+![alt text](assets/procedure_03.png)
+
 1. Selecione supervisores para validação na seção "Supervisores".
 2. Clique em "Enviar para validação".
 3. No modal, insira observações relevantes para a validação, caso necessário.
 4. Clique em "Enviar".
+
+![alt text](assets/procedure_04.png)
 
 > [!IMPORTANT]
 > Com isso, o artefato deve passar para o estado "Em Revisão" e a alterações não serão possíveis até que a validação seja realizada por todos os supervisores selecionados.
@@ -231,17 +332,24 @@ Depois de preencher os dados de um exame físico, plano de tratamento ou procedi
 2. Na seção "Validação", é possível visualizar exames físicos, planos de tratamento e procedimentos, nos quais sua validação foi requisitada.
 3. Clique em um dos artefatos para visualizar mais informações sobre ele.
 
+![alt text](assets/validation_01.png)
+
 ## [Supervisor] Validar um artefato
 
 1. Na página de [Pedidos de Validação](https://odontolog.tech/validations), clique em "Ver completo" na seção de resumo do artefato que deseja validar. Isso te levará para a página do artefato.
+
+![alt text](assets/validation_02.png)
+
 2. Avalie as informações cadastradas pelo aluno.
 3. Clique em "Validar".
 4. No modal aberto, insira críticas construtivas em relação a atuação do aluno e registro das informações.
 5. Se considera que todos os requisitos foram atendidos, marque a opção "Aprovar" e insira uma nota para o aluno.
 6. Clique em "Enviar".
 
+![alt text](assets/validation_03.png)
+
 > [!TIP]
-> Caso o aluno não tenha atendido aos requisitos para realização de procedimento ou elaboração do plano de tratamento, existe a opção de "Reprovar" as modificações, o que inpede o aluno de finalizá-lo.
+> Caso o aluno não tenha atendido aos requisitos para realização de procedimento ou elaboração do plano de tratamento, existe a opção de "Reprovar" as modificações, o que impede o aluno de finalizá-lo.
 
 > [!NOTE]
 > O artefato continuará em revisão até que todos os supervisores selecionados realizem suas validações.
@@ -262,3 +370,5 @@ Nesse cenário, um supervisor pode acessar a página do plano de tratamento e ed
 1. Acesse a página do plano de tratamento
 2. Clique no ícone de "mais" (+) na seção "Procedimentos do plano" e insira as informações no modal.
 3. Alternativamente, clique no ícone "opções" (...) do procedimento desejado e selecione a opção "Editar", para editar um procedimento existente.
+
+![alt text](assets/treatment_09.png)
