@@ -5,11 +5,11 @@
 1. Acesse o prontuário do paciente.
 2. Clique na aba "Tratamentos".
 
-![alt text](assets/treatments_01.png)
+![alt text](assets/treatment_01.png)
 
 3. Clique em um dos planos de tratamento para ver um resumo das informações na seção lateral.
 
-![alt text](assets/treatments_02.png)
+![alt text](assets/treatment_02.png)
 
 ## Criar novo plano de tratamento para um paciente
 
@@ -17,7 +17,7 @@
 2. Clique no ícone de "mais" (+).
 3. No modal aberto, clique em "Confirmar".
 
-![alt text](assets/treatments_03.png)
+![alt text](assets/treatment_03.png)
 
 4. Você será redirecionado para a página do plano de tratamento.
 
@@ -25,13 +25,13 @@
 
 A página do plano de tratamento é similar à página do exame físico, exceto pela seção "Procedimentos do plano". Para adicionar um novo plano siga os passos abaixo.
 
-![alt text](assets/treatments_04.png)
+![alt text](assets/treatment_04.png)
 
 1. Localize a seção "Planos de tratamento".
 2. Clique no ícone de "mais" (+) no canto superior direito.
 3. No modal aberto, selecione o procedimento desejado, os dentes relacionados, a sessão planejada e área de estudo.
 
-![alt text](assets/treatments_05.png)
+![alt text](assets/treatment_05.png)
 
 4. Clique em "Adicionar".
 5. O procedimento deve aparecer na listagem.
@@ -50,7 +50,7 @@ Para deletar um procedimento, siga os passos abaixo.
 1. Clique no ícone "opções" (...) do procedimento desejado e selecione a opção "Excluir".
 2. No modal aberto, clique em "Confirmar".
 
-![alt text](assets/treatments_06.png)
+![alt text](assets/treatment_06.png)
 
 ## [Supervisor] Editar plano de tratamento em andamento
 

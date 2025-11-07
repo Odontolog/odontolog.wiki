@@ -11,14 +11,14 @@ A página do procedimento é exatamente igual à página do exame físico. Ver t
 3. Clique no planos de tratamento desejado.
 4. Na seção de resumo lateral, clique no nome do procedimento desejado.
 
-![alt text](assets/treatments_07.png)
+![alt text](assets/treatment_07.png)
 
 Ou
 
 1. Acesse a página do plano de tratamento.
 2. Na seção "Procedimentos do plano", clique no nome do procedimento desejado.
 
-![alt text](assets/treatments_08.png)
+![alt text](assets/treatment_08.png)
 
 ## Visualizar procedimentos finalizados
 
