@@ -32,8 +32,8 @@ Para ver todos os pacientes cadastrados, acesse a página de [Pacientes](https:/
 ![alt text](assets/patient_03.png)
 
 2. Digite o nome (ou parte do nome) do paciente.
-3. Selecione o paciente nos resultados ou pressione Enter para abrir o prontuário.
-4. Se o paciente não aparecer, solicite que um supervisor o cadastre.
+3. Selecione o paciente nos resultados ou pressione a tecla "Enter" para abrir o prontuário.
+4. [Aluno] Se o paciente não aparecer, solicite que um supervisor o cadastre.
 
 ## Editar dados básicos de um paciente
 

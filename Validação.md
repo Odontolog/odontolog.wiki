@@ -6,7 +6,7 @@ Depois de preencher os dados de um exame físico, plano de tratamento ou procedi
 
 ![alt text](assets/procedure_03.png)
 
-1. Selecione supervisores para validação na seção "Supervisores".
+1. Selecione supervisores para validação na seção "Supervisores", clicando no ícone de "editar".
 2. Clique em "Enviar para validação".
 3. No modal, insira observações relevantes para a validação, caso necessário.
 4. Clique em "Enviar".
@@ -42,4 +42,4 @@ Depois de preencher os dados de um exame físico, plano de tratamento ou procedi
 > Caso o aluno não tenha atendido aos requisitos para realização de procedimento ou elaboração do plano de tratamento, existe a opção de "Reprovar" as modificações, o que impede o aluno de finalizá-lo.
 
 > [!NOTE]
-> O artefato continuará em revisão até que todos os supervisores selecionados realizem suas validações.
+> O artefato continuará em revisão até que todos os supervisores selecionados realizem suas validações. Ao final, caso um dos supervisores reprove o artefato, ele voltará para o estado de modificação para que o aluno realize as devidas correções.

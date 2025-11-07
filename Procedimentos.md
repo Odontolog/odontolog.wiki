@@ -8,7 +8,7 @@ A página do procedimento é exatamente igual à página do exame físico. Ver t
 
 1. Acesse o prontuário do paciente.
 2. Clique na aba "Tratamentos".
-3. Clique no planos de tratamento desejado.
+3. Clique no plano de tratamento desejado.
 4. Na seção de resumo lateral, clique no nome do procedimento desejado.
 
 ![alt text](assets/treatment_07.png)
@@ -36,12 +36,10 @@ Ou
 
 ## Especificar data da próxima consulta do paciente
 
-1. Acesse o prontuário do paciente.
-2. Clique na aba "Histórico Geral".
-3. Localize a seção de "Próxima consulta".
-4. Clique no ícone de "editar".
-5. Selecione a data da próxima consulta.
-6. Clique em "Salvar" para registrar a nova data.
+1. Na aba "Histórico Geral", localize a seção de "Próxima consulta".
+2. Clique no ícone de "editar".
+3. Selecione a data da próxima consulta.
+4. Clique em "Salvar" para registrar a nova data.
 
 ![alt text](assets/procedure_02.png)
 

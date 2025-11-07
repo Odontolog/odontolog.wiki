@@ -13,7 +13,7 @@
 
 ![alt text](assets/anamnese_02.png)
 
-6. Faça o mesmo para as demais seções
+6. Faça o mesmo para as demais seções.
 
 > [!NOTE]
 > As alterações feitas no formulário da anamnese do paciente são registrada na seção "Histórico de modificações".

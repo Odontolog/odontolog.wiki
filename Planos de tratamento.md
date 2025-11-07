@@ -23,7 +23,7 @@
 
 ## Elaboração do plano de tratamento
 
-A página do plano de tratamento é similar à página do exame físico, exceto pela seção "Procedimentos do plano". Para adicionar um novo plano siga os passos abaixo.
+A página do plano de tratamento é similar à página do exame físico, exceto pela seção "Procedimentos do plano". Para adicionar um novo procedimento siga os passos abaixo.
 
 ![alt text](assets/treatment_04.png)
 
@@ -65,7 +65,7 @@ Quando o plano está em andamento, o aluno não tem mais a liberdade de editá-l
 
 Nesse cenário, um supervisor pode acessar a página do plano de tratamento e editar a ordem dos procedimentos, além de inserir novos.
 
-1. Acesse a página do plano de tratamento
+1. Acesse a página do plano de tratamento.
 2. Clique no ícone de "mais" (+) na seção "Procedimentos do plano" e insira as informações no modal.
 3. Alternativamente, clique no ícone "opções" (...) do procedimento desejado e selecione a opção "Editar", para editar um procedimento existente.
 
