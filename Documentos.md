@@ -20,6 +20,7 @@ Na aba "Documentos", além de visualizar todos os documentos anexados a exames f
 
 1. Clique no ícone de upload no canto superior direito da seção "Documentos e exames".
 2. No modal aberto, arraste e solte um arquivo na região pontilhada ou clique para selecionar um arquivo.
-3. Clicar em "Salvar".
+3. Adicione uma descrição para o arquivo no campo de texto.
+4. Clique em "Salvar".
 
 ![alt text](assets/documentos_03.png)
